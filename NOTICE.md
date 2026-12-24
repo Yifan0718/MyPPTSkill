@@ -1,4 +1,4 @@
-> In the upstream notice below, MIT refers to [GordenSun's original contributions](licenses/LICENSE-UPSTREAM). Yifan0718's additions and modifications are covered by [NC-MIT 1.1](LICENSE-MODIFICATIONS).
+> In the upstream notice below, MIT refers to [GordenSun's original contributions](licenses/LICENSE-UPSTREAM). Yifan0718's additions and modifications are covered by [MITNC-1.0](LICENSE-MODIFICATIONS).
 
 # NOTICE — Templates Usage Restriction
 

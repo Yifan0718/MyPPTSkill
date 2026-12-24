@@ -119,5 +119,5 @@
 
 ## 许可正文与资源清单
 
-- [项目许可及范围](LICENSE) · [修改部分 NC-MIT 1.1 许可](LICENSE-MODIFICATIONS) · [上游 MIT 许可](licenses/LICENSE-UPSTREAM)
+- [项目许可及范围](LICENSE) · [修改部分 MITNC-1.0 许可](LICENSE-MODIFICATIONS) · [上游 MIT 许可](licenses/LICENSE-UPSTREAM)
 - [发布资源说明](RELEASE.md) · [文件清单](release-manifest.json) · [SHA-256校验值](SHA256SUMS)

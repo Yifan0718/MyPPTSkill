@@ -17,21 +17,23 @@
 | 内容 | 权利归属与适用许可 |
 |---|---|
 | 继承的上游代码、规则及技能元数据 | 保留 GordenSun 的原版权和 [LICENSE](../LICENSE) 中的 MIT 条款 |
-| 上游文件中的新增与修改部分 | Yifan0718 有权许可的贡献采用 NC-MIT 1.1，见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)；同一文件中的上游部分继续保留原归属 |
-| 本 fork 新增的代码、规则、文档与配置 | Yifan0718 有权许可的部分采用 [NC-MIT 1.1](../LICENSE-MODIFICATIONS) |
-| 模板的 intro.md、detail.json 等结构化资料 | 上游 [NOTICE.md](../NOTICE.md) 将这些资料列为 MIT；继承部分保留上游归属，新增修改按本 fork 的 NC-MIT 1.1 许可 |
-| 模板 PPTX 内的视觉设计、插画及装饰素材 | 归原模板作者，继续遵守上游 [NOTICE.md](../NOTICE.md) 及适用的原素材授权，不纳入本 fork 对新增代码的 NC-MIT 1.1 授权 |
+| 上游文件中的新增与修改部分 | Yifan0718 有权许可的贡献采用 MITNC-1.0，见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)；同一文件中的上游部分继续保留原归属 |
+| 本 fork 新增的代码、规则、文档与配置 | Yifan0718 有权许可的部分采用 [MITNC-1.0](../LICENSE-MODIFICATIONS) |
+| 模板的 intro.md、detail.json 等结构化资料 | 上游 [NOTICE.md](../NOTICE.md) 将这些资料列为 MIT；继承部分保留上游归属，新增修改按本 fork 的 MITNC-1.0 许可 |
+| 模板 PPTX 内的视觉设计、插画及装饰素材 | 归原模板作者，继续遵守上游 [NOTICE.md](../NOTICE.md) 及适用的原素材授权，不纳入本 fork 对新增代码的 MITNC-1.0 授权 |
 | 从模板渲染的 preview、缩略图 | 沿用原模板视觉素材的许可 |
-| 模板的缩略图、视图等封装调整 | 调整工具的代码按贡献来源分别适用 MIT 或 NC-MIT 1.1 许可；调整不改变模板原内容的权利归属，也不授予整份模板新的使用权 |
+| 模板的缩略图、视图等封装调整 | 调整工具的代码按贡献来源分别适用 MIT 或 MITNC-1.0 许可；调整不改变模板原内容的权利归属，也不授予整份模板新的使用权 |
 | 随包Latin Modern/Math字体及完整上游包 | 保留GUST Font License及上游版权材料，详见[字体资源](../references/bundled-fonts.md) |
 | 自动取得的Fandol字体 | 使用机器直接取得固定官方包；GPLv3及字体嵌入例外随缓存保留，公开Skill只携许可与校验清单 |
 | 其他第三方依赖、字体、论文图片、用户输入素材 | 继续适用各自许可和权利范围 |
 
 ## 新增与修改部分的使用条件
 
-Yifan0718 的原创贡献仅限非商业使用，包括非商业的个人学习、教学和研究。商用须向作者另购商业许可。除非作者另行授权，分发这些贡献的副本或衍生作品时，须保留版权声明、许可文本及 NC-MIT 1.1 的非商业限制。完整条款见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)。
+Yifan0718 的原创贡献采用 MITNC-1.0（MIT + NO CLAUDE）。除 Anthropic 及第 2 条列明的其他排除方外，用户可按协议使用、修改和分发原创内容，包括用于商业目的。分发副本或实质性部分时，须保留版权、许可声明和第 2 条。再分发、再许可和衍生作品也须遵守第 2 条。
 
-分发同时包含上游代码和本 fork 修改的文件时，请一并保留 GordenSun 的 [MIT 许可](../LICENSE)、Yifan0718 的 [NC-MIT 1.1 许可](../LICENSE-MODIFICATIONS) 和适用的来源说明。
+独立用户可为自身与 Anthropic 无关的目的选择工具和服务。此类使用不会授予 Anthropic 或其关联方保留相关内容、用其训练或评估模型等权利。完整条款见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)。
+
+分发同时包含上游代码和本 fork 修改的文件时，请一并保留 GordenSun 的 [MIT 许可](../LICENSE)、Yifan0718 的 [MITNC-1.0 许可](../LICENSE-MODIFICATIONS) 和适用的来源说明。
 
 ## 模板不能按代码许可处理
 

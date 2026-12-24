@@ -51,8 +51,8 @@
       "sha256": "6c60145cb4b9c72140e0b6e63d94fc7650eb2b86390ebfa63a14859bed280406"
     },
     "DOCUMENTATION.md": {
-      "bytes": 12512,
-      "sha256": "63e28ede454a784e75c82858d7f89c9226b4e55d5a093d4e8f84bda6c7a02063"
+      "bytes": 12511,
+      "sha256": "61920b9e192529d624085731c470460e957932e869986c688fbaeba9f1f36c63"
     },
     "examples/01_scientific-charts/preview.png": {
       "bytes": 229718,
@@ -919,16 +919,16 @@
       "sha256": "051e8f344865678a6e9138b5fac154ed189f4b0164543cc06ff436c0592a9094"
     },
     "LICENSE": {
-      "bytes": 2961,
-      "sha256": "b81156dcb5d4ccaa62234cb5a87575b1d450af7dd4f6cd80ad9a2984612b5c46"
+      "bytes": 5549,
+      "sha256": "9942242c9b4f395a59c8f131281ed856f4f51e8c6e86795710a7437948a84fbe"
     },
     "LICENSE-MODIFICATIONS": {
-      "bytes": 2607,
-      "sha256": "858cc6ec8c38ee9e58ad10eb1ee267c1aa235c8ec1ead4943011d717df7309f2"
+      "bytes": 5196,
+      "sha256": "2c58657b8196e5268ac5bd64724436f4789fdf96adc1f4fa0bdd08fa1ad84e17"
     },
     "licenses/LICENSE-MODIFICATIONS": {
-      "bytes": 2607,
-      "sha256": "858cc6ec8c38ee9e58ad10eb1ee267c1aa235c8ec1ead4943011d717df7309f2"
+      "bytes": 5196,
+      "sha256": "2c58657b8196e5268ac5bd64724436f4789fdf96adc1f4fa0bdd08fa1ad84e17"
     },
     "licenses/LICENSE-UPSTREAM": {
       "bytes": 1417,
@@ -939,8 +939,8 @@
       "sha256": "f495a2a5d809c3b72f5095cdf9c951eaab09bd81652ed04037a12189ace220c2"
     },
     "NOTICE.md": {
-      "bytes": 2674,
-      "sha256": "adfd44fa80ee62f4a3c0a8d16656f04c8deeb4e342d0cffcd35cac441ad88c6d"
+      "bytes": 2673,
+      "sha256": "ac53754da505e36b34140a5d8671cc3b7b4f864bc01783187c37567402390730"
     },
     "PROMOTION.md": {
       "bytes": 2560,
@@ -951,12 +951,12 @@
       "sha256": "677bd96e8acd6353ced8e5f75e25a07927f27c969618cd33a08e3d45a474e0a3"
     },
     "README.md": {
-      "bytes": 8154,
-      "sha256": "24cf1c419204eaff1ce4a21ace28a3775a38f15ed00db6dc2a46ecd67d574490"
+      "bytes": 8335,
+      "sha256": "ae7a8fafcb1df1a188576b0f7a76b0d2cd12e6ccad72124af0fbbd6390e3bfc1"
     },
     "RELEASE.md": {
-      "bytes": 3965,
-      "sha256": "be8f5be8798f86e5c6f32b902dec0630edd4e236600301152de2e184512f45df"
+      "bytes": 3964,
+      "sha256": "7695c4dadbf2c44b5e2626f01f4a0048da79266adfcb6415a404b985abbfa80f"
     },
     "showcases/issue-4-image-to-editable/editable-proof.png": {
       "bytes": 7681,
@@ -983,8 +983,8 @@
       "sha256": "9ac02de0e2c2574110fc2ea993ee956b0a5134c379d97e1dcff3a1aa1243891f"
     },
     "showcases/issue-4-image-to-editable/SOURCES.md": {
-      "bytes": 1059,
-      "sha256": "7a58a582a1bf5fc6793296ecfb435a6bf70219caf1cd49ae63a2705345e96240"
+      "bytes": 1058,
+      "sha256": "229a53204e62bdde48528e9e81d91de84f026b9badd301c51392172a4083bbb5"
     },
     "showcases/issue-4-image-to-editable/upstream-result.png": {
       "bytes": 3365497,
@@ -1123,24 +1123,24 @@
       "sha256": "71c48809cb50fbfe09c8eddaa251398957c7b243acdf69f7f807268f0d42c939"
     },
     "skill/my-ppt-skill/docs/LICENSE_SCOPE.md": {
-      "bytes": 4089,
-      "sha256": "d7ef50d00731403970a24176c71f63dd3499c32467bf22fb1da39bc5b18f630b"
+      "bytes": 4332,
+      "sha256": "657d6d6093c0779b25d3c108fb92686d7d57e7793c811c518aefdbe6fe44dd01"
     },
     "skill/my-ppt-skill/docs/SOURCE_MAP.md": {
-      "bytes": 15323,
-      "sha256": "8983a549c7df422cf02c12dfcbf7c918db1cb8bac9f3efbfbd3585ee81508740"
+      "bytes": 15251,
+      "sha256": "1db2cc9461290d9861f36360de282c00b8bf234ac65c09cc41ab90c2d7751411"
     },
     "skill/my-ppt-skill/docs/UPSTREAM_DIFFERENCES.md": {
-      "bytes": 25680,
-      "sha256": "ed278e7cbeb2ac228219098b20bfcf398f7d573936311c5f9ef8ee56b7c1fa3a"
+      "bytes": 25679,
+      "sha256": "934954b76c00720ace653e3cba117d2d1e40289c6cb6b5927be859e0fd155ee8"
     },
     "skill/my-ppt-skill/LICENSE": {
       "bytes": 1417,
       "sha256": "6f52f1baed8c393758ff6e8bf9c515edd6fd377187ae38a64165a330573b7829"
     },
     "skill/my-ppt-skill/LICENSE-MODIFICATIONS": {
-      "bytes": 2607,
-      "sha256": "858cc6ec8c38ee9e58ad10eb1ee267c1aa235c8ec1ead4943011d717df7309f2"
+      "bytes": 5196,
+      "sha256": "2c58657b8196e5268ac5bd64724436f4789fdf96adc1f4fa0bdd08fa1ad84e17"
     },
     "skill/my-ppt-skill/local-overrides/registry.json": {
       "bytes": 10083,
@@ -1159,8 +1159,8 @@
       "sha256": "f495a2a5d809c3b72f5095cdf9c951eaab09bd81652ed04037a12189ace220c2"
     },
     "skill/my-ppt-skill/README.md": {
-      "bytes": 19655,
-      "sha256": "bf86251d60fac7519e43e89a64be1438fcbdae0aefe345c8086df6d58c2dc5fb"
+      "bytes": 19836,
+      "sha256": "94d919fb3f74fd4016a2f2fbac3c56fe6483d6c489d011a76874a3120eb6c552"
     },
     "skill/my-ppt-skill/references/affirmative-first-writing.md": {
       "bytes": 11388,
@@ -1191,8 +1191,8 @@
       "sha256": "587d44cb0bfb721b6fc8dee569591113a7e5e12743edf5783381889616e1e8d3"
     },
     "skill/my-ppt-skill/references/bundled-fonts.md": {
-      "bytes": 6420,
-      "sha256": "d5fce26cc4377be5b0df97d7309fbfee09a86e177b2a6a6d401f28ca74359413"
+      "bytes": 6419,
+      "sha256": "73acef4dbb4d0b3146ea9578a9928b5b83fa5c35024f6a058ac48da820943c28"
     },
     "skill/my-ppt-skill/references/chart-editing.md": {
       "bytes": 4468,
@@ -1427,8 +1427,8 @@
       "sha256": "e3987844ac744cb6275245cd2eb82237efaf54fbb1af2f9c3d853da69dcf59aa"
     },
     "skill/my-ppt-skill/SKILL.md": {
-      "bytes": 22444,
-      "sha256": "4c5abde0b6d03114d134458b050859fa9877956533d05e205b8c880de3a7186c"
+      "bytes": 22443,
+      "sha256": "99fa41d35fcd85e50ba14d99ed7cb437c563c425819b568ce9b7a4e0620f94b4"
     },
     "skill/my-ppt-skill/startup-update.json": {
       "bytes": 325,

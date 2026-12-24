@@ -67,4 +67,4 @@ python scripts/setup_fonts.py --project-dir work/source --export-bootstrap
 
 Fandol采用GPLv3及文档嵌入例外。当前官方发布包含OTF、README与COPYING，对应编辑源的完整性尚未确认，因此公开Skill采用官方自动获取方案；用户缓存保留完整原包与许可。生成文档的字体嵌入按其例外处理。
 
-第三方字体沿用各自许可。原始版权/许可材料在`assets/fonts/licenses/`，LM完整发布包在`assets/fonts/upstream/`；新增配置工具采用本项目的 NC-MIT 1.1 许可。字体文件保持原始字节。
+第三方字体沿用各自许可。原始版权/许可材料在`assets/fonts/licenses/`，LM完整发布包在`assets/fonts/upstream/`；新增配置工具采用本项目的 MITNC-1.0 许可。字体文件保持原始字节。

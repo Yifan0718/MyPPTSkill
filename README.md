@@ -101,7 +101,7 @@ manuscript and deliver the PDFs with editable source projects.
 
 ## Fork与许可
 
-Fork自 **[GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)**。维护者：**Yifan0718**（[liuyifan111111@gmail.com](mailto:liuyifan111111@gmail.com)）。新增及修改部分采用 [NC-MIT 1.1](LICENSE)，仅限非商业用途，商用须另购授权。上游代码、模板与第三方素材保留各自许可。[完整许可与来源](skill/my-ppt-skill/docs/LICENSE_SCOPE.md)
+Fork自 **[GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)**。维护者：**Yifan0718**（[liuyifan111111@gmail.com](mailto:liuyifan111111@gmail.com)）。新增及修改部分采用 [MITNC-1.0（No Claude）](LICENSE)。除 Anthropic 及第 2 条列明的其他排除方外，用户可按协议使用、修改和分发原创内容，包括用于商业目的。再分发时须保留版权及许可声明，并延续第 2 条的限制。上游代码、模板与第三方素材保留各自许可。[完整许可与来源](skill/my-ppt-skill/docs/LICENSE_SCOPE.md)
 
 **欢迎 Star / Fork / 提出意见。** [GitHub项目](https://github.com/Yifan0718/MyPPTSkill)
 

@@ -34,6 +34,6 @@
 
 **815项Python测试、6项入口测试、2项PowerShell流程测试全部通过。** [验证摘要](VALIDATION.md) · [完整更新日志](CHANGELOG.md) · [作品集](examples/2.0/README.md)
 
-Fork自[GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)。Yifan0718的新增及修改部分采用 [NC-MIT 1.1](LICENSE)，上游内容按各自许可处理。
+Fork自[GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)。Yifan0718的新增及修改部分采用 [MITNC-1.0](LICENSE)，上游内容按各自许可处理。
 
 **欢迎 Star / Fork / 提出意见。** https://github.com/Yifan0718/MyPPTSkill
