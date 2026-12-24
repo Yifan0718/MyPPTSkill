@@ -29,6 +29,6 @@
 
 ## 使用与许可
 
-Slides使用过第三方模板、论文图像或其他资料，代码的MIT许可不自动覆盖这些素材。保留来源与署名，具体权利以原素材和上游声明为准。原模板声明见 ../licenses/NOTICE-TEMPLATES.md；本fork的许可分层说明见完整资源中的skill/my-ppt-skill/docs/LICENSE_SCOPE.md。
+Slides使用过第三方模板、论文图像或其他资料，这些素材沿用各自的许可。保留来源与署名，具体权利以原素材和上游声明为准。原模板声明见 ../licenses/NOTICE-TEMPLATES.md；本fork的许可分层说明见完整资源中的skill/my-ppt-skill/docs/LICENSE_SCOPE.md。
 
 每份样本提供已验收的PPTX、PDF与预览，catalog.json记录文件哈希。C++、LaTeX和MATLAB主题另附可用教学源码，方便对照学习。

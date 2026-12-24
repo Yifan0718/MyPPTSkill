@@ -175,7 +175,7 @@ python scripts/apply_update.py apply --stage <同一个暂存目录>
 
 Fork 来源：**[GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill)**；差异对照基线为上游 **1.0.20**。保留 GordenSun 的原版权声明。
 
-本 fork 由 **Yifan0718** 维护（[liuyifan111111@gmail.com](mailto:liuyifan111111@gmail.com)），有权许可的新增代码、规则和文档采用 [MIT](LICENSE-MODIFICATIONS)。上游代码、结构化资料与第三方模板不是同一个授权范围，混合文件和素材的归属见[许可与来源说明](docs/LICENSE_SCOPE.md)。上游 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md) 保留，模板素材不会因为 fork 或代码许可而获得新的授权。
+本 fork 由 **Yifan0718** 维护（[liuyifan111111@gmail.com](mailto:liuyifan111111@gmail.com)），有权许可的新增代码、规则和文档采用 [NC-MIT 1.1](LICENSE-MODIFICATIONS)，仅限非商业用途，商用须另购授权。上游代码、结构化资料与第三方模板不是同一个授权范围，混合文件和素材的归属见[许可与来源说明](docs/LICENSE_SCOPE.md)。上游 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md) 保留，模板素材不会因为 fork 或代码许可而获得新的授权。
 
 ## 首次阅读、案例与修订
 

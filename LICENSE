@@ -1,29 +1,58 @@
-MIT License
+NC-MIT License 1.1 (Non-Commercial MIT License)
 
-Copyright (c) 2026 GordenSun
+Copyright (c) 2026 Yifan0718 <liuyifan111111@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+to use, copy, modify, merge, publish, and distribute copies of the Software,
+subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Non-Commercial Use:
+   The Software may be used only for personal, educational, research, or other
+   non-commercial purposes. Any use of the Software, in whole or in part, for
+   commercial purposes requires a separate commercial license purchased directly
+   from the original author(s) listed in the copyright notice.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Attribution:
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
 
-==============================================================================
+3. Copyleft for Non-Commercial Restriction:
+   Any modified or unmodified copies, forks, or derivative works of the
+   Software must retain this same NC-MIT License, including the Non-Commercial
+   restriction. You may not relicense the Software, or any part of it, under
+   terms that would permit commercial use without explicit written permission
+   from the Author.
 
-The MIT license above applies to the **source code only** (everything under
-`scripts/`, `references/`, and the top-level skill metadata files).
+4. Exception for Licensed Commercial Use:
+   Holders of a valid commercial license from the Author are exempt from the
+   Non-Commercial restriction and the copyleft requirements of this NC-MIT License.
+   Such use is governed solely by the terms of the separate commercial license agreement.
 
-The PowerPoint **templates** under `templates/` are governed by a separate
-non-commercial notice; see NOTICE.md for details.
+5. Derivative Works:
+   Any modifications, adaptations, or derivative works based on the Software
+   must remain under this NC-MIT License unless the original author(s) grant
+   explicit written permission for a different license.
+
+6. No Unauthorized Commercial Grants:
+   No third party, including creators of derivative works, may grant or transfer
+   commercial rights to this Software or derivative works thereof. Only the
+   original author(s) listed in the copyright notice may grant commercial
+   licenses.
+
+7. No Warranty:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+Scope of this license in MyPPTSkill
+-----------------------------------
+NC-MIT 1.1 applies to Yifan0718's original additions and modifications.
+GordenSun's upstream code retains its original MIT license (see
+licenses/LICENSE-UPSTREAM). Template materials are subject to NOTICE.md.
+For detailed attribution, see skill/my-ppt-skill/docs/LICENSE_SCOPE.md.

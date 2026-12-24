@@ -17,25 +17,21 @@
 | 内容 | 权利归属与适用许可 |
 |---|---|
 | 继承的上游代码、规则及技能元数据 | 保留 GordenSun 的原版权和 [LICENSE](../LICENSE) 中的 MIT 条款 |
-| 上游文件中的新增与修改部分 | Yifan0718 有权许可的贡献采用 MIT，见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)；同一文件中的上游部分继续保留原归属 |
-| 本 fork 新增的代码、规则、文档与配置 | Yifan0718 有权许可的部分采用 [MIT](../LICENSE-MODIFICATIONS) |
-| 模板的 intro.md、detail.json 等结构化资料 | 上游 [NOTICE.md](../NOTICE.md) 将这些资料列为 MIT；继承部分保留上游归属，新增修改按本 fork 的 MIT 许可 |
-| 模板 PPTX 内的视觉设计、插画及装饰素材 | 归原模板作者，继续遵守上游 [NOTICE.md](../NOTICE.md) 及适用的原素材授权，不纳入本 fork 对新增代码的 MIT 授权 |
-| 从模板渲染的 preview、缩略图 | 仍含原模板视觉素材，不能因重新渲染而改称本 fork 独占所有或自动适用 MIT |
-| 模板的缩略图、视图等封装调整 | 调整工具的代码按对应 MIT 许可；调整不改变模板原内容的权利归属，也不授予整份模板新的使用权 |
+| 上游文件中的新增与修改部分 | Yifan0718 有权许可的贡献采用 NC-MIT 1.1，见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)；同一文件中的上游部分继续保留原归属 |
+| 本 fork 新增的代码、规则、文档与配置 | Yifan0718 有权许可的部分采用 [NC-MIT 1.1](../LICENSE-MODIFICATIONS) |
+| 模板的 intro.md、detail.json 等结构化资料 | 上游 [NOTICE.md](../NOTICE.md) 将这些资料列为 MIT；继承部分保留上游归属，新增修改按本 fork 的 NC-MIT 1.1 许可 |
+| 模板 PPTX 内的视觉设计、插画及装饰素材 | 归原模板作者，继续遵守上游 [NOTICE.md](../NOTICE.md) 及适用的原素材授权，不纳入本 fork 对新增代码的 NC-MIT 1.1 授权 |
+| 从模板渲染的 preview、缩略图 | 沿用原模板视觉素材的许可 |
+| 模板的缩略图、视图等封装调整 | 调整工具的代码按贡献来源分别适用 MIT 或 NC-MIT 1.1 许可；调整不改变模板原内容的权利归属，也不授予整份模板新的使用权 |
 | 随包Latin Modern/Math字体及完整上游包 | 保留GUST Font License及上游版权材料，详见[字体资源](../references/bundled-fonts.md) |
 | 自动取得的Fandol字体 | 使用机器直接取得固定官方包；GPLv3及字体嵌入例外随缓存保留，公开Skill只携许可与校验清单 |
-| 其他第三方依赖、字体、论文图片、用户输入素材 | 继续适用各自许可和权利范围，不因被工具使用而自动成为本项目 MIT 内容 |
+| 其他第三方依赖、字体、论文图片、用户输入素材 | 继续适用各自许可和权利范围 |
 
-这是两个贡献来源使用相同 MIT 条款的组合，不是删除原作者后把整项目重新归为 Yifan0718。上游 LICENSE 和 NOTICE 保持原文；本文件说明本 fork 的边界，不替代它们。
+## 新增与修改部分的使用条件
 
-## 你的修改采用 MIT，意味着什么
+Yifan0718 的原创贡献仅限非商业使用，包括非商业的个人学习、教学和研究。商用须向作者另购商业许可。除非作者另行授权，分发这些贡献的副本或衍生作品时，须保留版权声明、许可文本及 NC-MIT 1.1 的非商业限制。完整条款见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)。
 
-MIT 允许接收者使用、复制、修改、合并、发布、分发、再许可和销售获授权的代码及文档，包括用于商业项目。接收者必须在相应副本或实质性部分中保留版权和许可声明。MIT 不要求接收者公开修改后的源码，并包含无担保及责任限制条款；正式英文文本见 [LICENSE-MODIFICATIONS](../LICENSE-MODIFICATIONS)。
-
-因此，使用或分发包含两方贡献的代码／规则时，应保留上游 LICENSE、你的 LICENSE-MODIFICATIONS，以及适用的来源说明。不能只保留自己的姓名而删除 GordenSun；也不能保留 GordenSun 后省略本 fork 修改部分的版权声明。
-
-对你的新增规则采用 MIT，并不等于这些规则中的功能约束自动取消：Agent 执行 Skill 时仍须遵循其工作规范。许可决定他人可如何复制、修改和分发这些内容，执行规范决定当前 Skill 如何完成任务。
+分发同时包含上游代码和本 fork 修改的文件时，请一并保留 GordenSun 的 [MIT 许可](../LICENSE)、Yifan0718 的 [NC-MIT 1.1 许可](../LICENSE-MODIFICATIONS) 和适用的来源说明。
 
 ## 模板不能按代码许可处理
 

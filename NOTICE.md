@@ -1,3 +1,5 @@
+> In the upstream notice below, MIT refers to [GordenSun's original contributions](licenses/LICENSE-UPSTREAM). Yifan0718's additions and modifications are covered by [NC-MIT 1.1](LICENSE-MODIFICATIONS).
+
 # NOTICE — Templates Usage Restriction
 
 The PowerPoint files under `templates/<slug>/template.pptx`, along with the
